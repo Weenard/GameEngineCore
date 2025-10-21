@@ -1,6 +1,4 @@
-﻿using System.Diagnostics;
-
-namespace GeomLib;
+﻿namespace GeomLib;
 
 public struct Point
 {
@@ -132,7 +130,7 @@ public struct Vector
         => Math.Sqrt(x * x + y * y);
 
     public double VectorProductKComponent(Vector vector)
-        => this.x * vector.y - this.y * vector.x;
+        => x * vector.y - y * vector.x;
 
     public Vector RotateCounterCl(double rad)
     {
@@ -170,7 +168,7 @@ public struct Vector
 
     public double FindSin(Vector vector)
     {
-        double lenA = this.Length();
+        double lenA = Length();
         double lenB = vector.Length();
         if (lenA == 0 || lenB == 0)
             return 0;

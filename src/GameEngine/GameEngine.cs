@@ -7,8 +7,11 @@ public class Scene
 {
     private List<GameObject> c_objects = new();
 
-    public void AddObject(GameObject obj)
-        => c_objects.Add(obj);
+    public Scene AddObject(GameObject obj)
+    {
+        c_objects.Add(obj);
+        return this;
+    }
 
     public bool DeleteObject(GameObject obj)
     {
