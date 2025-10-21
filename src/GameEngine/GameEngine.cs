@@ -1,28 +1,15 @@
-﻿using System.ComponentModel;
+﻿using GeomLib;
+using System.Diagnostics.Tracing;
 
 namespace GameEngine;
-
-public struct Point
-{
-    public double x { get; set; }
-    public double y { get; set; }
-
-    public Point(double X, double Y)
-    {
-        x = X;
-        y = Y;
-    }
-    public static Point operator + (Point a, Point b)
-    {
-        return new Point(a.x + b.x, a.y + b.y);
-    }
-}
 
 public class Scene
 {
     private List<GameObject> c_objects = new();
 
-    public void AddObject(GameObject obj) => c_objects.Add(obj);
+    public void AddObject(GameObject obj)
+        => c_objects.Add(obj);
+
     public bool DeleteObject(GameObject obj)
     {
         if (obj == null)
@@ -30,42 +17,73 @@ public class Scene
 
         return c_objects.Remove(obj);
     }
-    public void IterateAllObj() { foreach (GameObject obj in c_objects) { obj.Iterate(); } }
 
-    public void CheckCollisions()
+    public IEnumerable<GameObject> Objects => c_objects;
+
+    public void IterateAllObj() { foreach (GameObject obj in c_objects) { obj.Iterate(); } }
+}
+
+public class Wall : GameObject
+{
+    public Line c_line { get; set; }
+
+    public override bool HasTransform()
+        => true;
+
+    public virtual Line GetTransform()
+        => c_line;
+
+    public Line GetLine() => c_line;
+
+    public override void Iterate()
     {
-        for (int i = 0; i < c_objects.Count; ++i)
-        {
-            for (int j = i + 1; j < c_objects.Count; ++j)
-            {
-                
-            }
-        }
+        Console.WriteLine("I am a silly wall :D");
+    }
+}
+
+public class Sharik : GameObject
+{
+    public Point c_coordinates { get; set; }
+    public Vector c_speed { get; set; }
+    public double c_radius {  get; set; }
+
+    public override bool HasPosition()
+        => true;
+
+    public override bool HasVelocity()
+        => true;
+
+    public override Vector GetVelocity()
+        => c_speed;
+
+    public override Point GetPosition()
+        => c_coordinates;
+
+    public override void Iterate()
+    {
+        c_coordinates += c_speed;
     }
 }
 
 public abstract class GameObject
 {
     public abstract void Iterate();
-}
 
-public class Wall : GameObject
-{
-    public Point c_point1 { get; set; }
-    public Point c_point2 { get; set; }
-    public override void Iterate()
-    {
-        // не знаю что сюда засунуть
-    }
-}
+    public virtual bool HasPosition()
+        => false;
 
-public class Sharik : GameObject
-{
-    public Point Coordinates { get; set; }
-    public Point Speed { get; set; } // храним скорость как радиус вектор до точки
+    public virtual bool HasTransform()
+        => false;
 
-    public override void Iterate()
-    {
-        Coordinates += Speed;
-    }
+    public virtual bool HasVelocity()
+        => false;
+
+    public virtual Line GetTransform()
+        => new Line();
+
+    public virtual Vector GetVelocity()
+        => new Vector();
+
+    public virtual Point GetPosition()
+        => new Point();
 }

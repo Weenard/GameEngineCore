@@ -6,4 +6,13 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="Leopotam.Ecs" Version="1.0.1" />
+    <PackageReference Include="Leopotam.EcsLite" Version="1.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GeomLib\GeomLib.csproj" />
+  </ItemGroup>
+
 </Project>

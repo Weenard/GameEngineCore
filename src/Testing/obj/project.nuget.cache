@@ -1,8 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "UCSoLoiEIZg=",
+  "dgSpecHash": "U02/Wp6LDRY=",
   "success": true,
   "projectFilePath": "C:\\Users\\wenard\\Desktop\\gitochek\\cs\\src\\Testing\\Testing.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\wenard\\.nuget\\packages\\leopotam.ecs\\1.0.1\\leopotam.ecs.1.0.1.nupkg.sha512",
+    "C:\\Users\\wenard\\.nuget\\packages\\leopotam.ecslite\\1.0.1\\leopotam.ecslite.1.0.1.nupkg.sha512"
+  ],
   "logs": []
 }

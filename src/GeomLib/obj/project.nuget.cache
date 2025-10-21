@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "u8IeSC8Jbvo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\wenard\\Desktop\\gitochek\\cs\\src\\GeomLib\\GeomLib.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\wenard\\.nuget\\packages\\leopotam.ecslite\\1.0.1\\leopotam.ecslite.1.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

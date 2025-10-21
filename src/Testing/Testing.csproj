@@ -8,7 +8,14 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Leopotam.Ecs" Version="1.0.1" />
+    <PackageReference Include="Leopotam.EcsLite" Version="1.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GameEngineEcs\GameEngineEcs.csproj" />
     <ProjectReference Include="..\GameEngine\GameEngine.csproj" />
+    <ProjectReference Include="..\GeomLib\GeomLib.csproj" />
   </ItemGroup>
 
 </Project>

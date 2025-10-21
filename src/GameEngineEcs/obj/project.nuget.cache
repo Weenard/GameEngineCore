@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "lLpfawaNw5o=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\wenard\\Desktop\\gitochek\\cs\\src\\GameEngineEcs\\GameEngineEcs.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\wenard\\.nuget\\packages\\leopotam.ecs\\1.0.1\\leopotam.ecs.1.0.1.nupkg.sha512",
+    "C:\\Users\\wenard\\.nuget\\packages\\leopotam.ecslite\\1.0.1\\leopotam.ecslite.1.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

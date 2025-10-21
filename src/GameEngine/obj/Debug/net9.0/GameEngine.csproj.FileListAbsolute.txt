@@ -20,3 +20,8 @@ C:\Users\wenard\Desktop\gitochek\cs\src\GameEngine\obj\Debug\net9.0\GameEngine.d
 C:\Users\wenard\Desktop\gitochek\cs\src\GameEngine\obj\Debug\net9.0\refint\GameEngine.dll
 C:\Users\wenard\Desktop\gitochek\cs\src\GameEngine\obj\Debug\net9.0\GameEngine.pdb
 C:\Users\wenard\Desktop\gitochek\cs\src\GameEngine\obj\Debug\net9.0\ref\GameEngine.dll
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngine\bin\Debug\net9.0\GeomLib.dll
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngine\bin\Debug\net9.0\GeomLib.pdb
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngine\obj\Debug\net9.0\GameEngine.csproj.AssemblyReference.cache
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngine\obj\Debug\net9.0\GameEngine.csproj.Up2Date
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngine\obj\Debug\net9.0\GameEngine.sourcelink.json

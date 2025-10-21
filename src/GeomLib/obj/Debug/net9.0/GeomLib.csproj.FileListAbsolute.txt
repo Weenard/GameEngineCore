@@ -1,0 +1,13 @@
+C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\bin\Debug\net9.0\GeomLib.deps.json
+C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\bin\Debug\net9.0\GeomLib.dll
+C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\bin\Debug\net9.0\GeomLib.pdb
+C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\obj\Debug\net9.0\GeomLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\obj\Debug\net9.0\GeomLib.AssemblyInfoInputs.cache
+C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\obj\Debug\net9.0\GeomLib.AssemblyInfo.cs
+C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\obj\Debug\net9.0\GeomLib.csproj.CoreCompileInputs.cache
+C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\obj\Debug\net9.0\GeomLib.dll
+C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\obj\Debug\net9.0\refint\GeomLib.dll
+C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\obj\Debug\net9.0\GeomLib.pdb
+C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\obj\Debug\net9.0\ref\GeomLib.dll
+C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\obj\Debug\net9.0\GeomLib.csproj.AssemblyReference.cache
+C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\obj\Debug\net9.0\GeomLib.sourcelink.json

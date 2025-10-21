@@ -2,28 +2,120 @@
   "version": 3,
   "targets": {
     "net9.0": {
+      "Leopotam.Ecs/1.0.1": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/Leopotam.Ecs.dll": {}
+        },
+        "runtime": {
+          "lib/netstandard2.0/Leopotam.Ecs.dll": {}
+        }
+      },
+      "Leopotam.EcsLite/1.0.1": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/Leopotam.EcsLite.dll": {}
+        },
+        "runtime": {
+          "lib/netstandard2.0/Leopotam.EcsLite.dll": {}
+        }
+      },
       "GameEngine/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "GeomLib": "1.0.0",
+          "Leopotam.Ecs": "1.0.1",
+          "Leopotam.EcsLite": "1.0.1"
+        },
         "compile": {
           "bin/placeholder/GameEngine.dll": {}
         },
         "runtime": {
           "bin/placeholder/GameEngine.dll": {}
         }
+      },
+      "GameEngineEcs/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "GameEngine": "1.0.0",
+          "GeomLib": "1.0.0",
+          "Leopotam.Ecs": "1.0.1",
+          "Leopotam.EcsLite": "1.0.1"
+        },
+        "compile": {
+          "bin/placeholder/GameEngineEcs.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/GameEngineEcs.dll": {}
+        }
+      },
+      "GeomLib/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "Leopotam.EcsLite": "1.0.1"
+        },
+        "compile": {
+          "bin/placeholder/GeomLib.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/GeomLib.dll": {}
+        }
       }
     }
   },
   "libraries": {
+    "Leopotam.Ecs/1.0.1": {
+      "sha512": "ypxVtnCr1llfJ032+TS7wmQukIZWtXPFg4LJu0JIAlC00GD6CDL4ueVQfSeSzecWNwbnn1psbqf/dD/wIliPPw==",
+      "type": "package",
+      "path": "leopotam.ecs/1.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "leopotam.ecs.1.0.1.nupkg.sha512",
+        "leopotam.ecs.nuspec",
+        "lib/netstandard2.0/Leopotam.Ecs.dll"
+      ]
+    },
+    "Leopotam.EcsLite/1.0.1": {
+      "sha512": "IdnqgAyLTWUtSWBp37q/VnMJrWve0ZKrl0rikj3RIBHo+y2YD+WgWJ81ulDJBtIS/gBfKA6ps0setnSykYsVQw==",
+      "type": "package",
+      "path": "leopotam.ecslite/1.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "leopotam.ecslite.1.0.1.nupkg.sha512",
+        "leopotam.ecslite.nuspec",
+        "lib/netstandard2.0/Leopotam.EcsLite.dll"
+      ]
+    },
     "GameEngine/1.0.0": {
       "type": "project",
       "path": "../GameEngine/GameEngine.csproj",
       "msbuildProject": "../GameEngine/GameEngine.csproj"
+    },
+    "GameEngineEcs/1.0.0": {
+      "type": "project",
+      "path": "../GameEngineEcs/GameEngineEcs.csproj",
+      "msbuildProject": "../GameEngineEcs/GameEngineEcs.csproj"
+    },
+    "GeomLib/1.0.0": {
+      "type": "project",
+      "path": "../GeomLib/GeomLib.csproj",
+      "msbuildProject": "../GeomLib/GeomLib.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net9.0": [
-      "GameEngine >= 1.0.0"
+      "GameEngine >= 1.0.0",
+      "GameEngineEcs >= 1.0.0",
+      "GeomLib >= 1.0.0",
+      "Leopotam.Ecs >= 1.0.1",
+      "Leopotam.EcsLite >= 1.0.1"
     ]
   },
   "packageFolders": {
@@ -53,14 +145,21 @@
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "C:\\Program Files\\dotnet\\library-packs": {},
-        "https://api.nuget.org/v3/index.json": {}
+        "https://api.nuget.org/v3/index.json": {},
+        "https://github.com/Leopotam/ecslite.git": {}
       },
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
+            "C:\\Users\\wenard\\Desktop\\gitochek\\cs\\src\\GameEngineEcs\\GameEngineEcs.csproj": {
+              "projectPath": "C:\\Users\\wenard\\Desktop\\gitochek\\cs\\src\\GameEngineEcs\\GameEngineEcs.csproj"
+            },
             "C:\\Users\\wenard\\Desktop\\gitochek\\cs\\src\\GameEngine\\GameEngine.csproj": {
               "projectPath": "C:\\Users\\wenard\\Desktop\\gitochek\\cs\\src\\GameEngine\\GameEngine.csproj"
+            },
+            "C:\\Users\\wenard\\Desktop\\gitochek\\cs\\src\\GeomLib\\GeomLib.csproj": {
+              "projectPath": "C:\\Users\\wenard\\Desktop\\gitochek\\cs\\src\\GeomLib\\GeomLib.csproj"
             }
           }
         }
@@ -80,6 +179,16 @@
     "frameworks": {
       "net9.0": {
         "targetAlias": "net9.0",
+        "dependencies": {
+          "Leopotam.Ecs": {
+            "target": "Package",
+            "version": "[1.0.1, )"
+          },
+          "Leopotam.EcsLite": {
+            "target": "Package",
+            "version": "[1.0.1, )"
+          }
+        },
         "imports": [
           "net461",
           "net462",

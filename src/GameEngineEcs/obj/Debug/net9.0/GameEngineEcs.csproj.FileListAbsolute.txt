@@ -1,0 +1,17 @@
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngineEcs\bin\Debug\net9.0\GameEngineEcs.deps.json
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngineEcs\bin\Debug\net9.0\GameEngineEcs.dll
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngineEcs\bin\Debug\net9.0\GameEngineEcs.pdb
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngineEcs\bin\Debug\net9.0\GameEngine.dll
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngineEcs\bin\Debug\net9.0\GeomLib.dll
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngineEcs\bin\Debug\net9.0\GameEngine.pdb
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngineEcs\bin\Debug\net9.0\GeomLib.pdb
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngineEcs\obj\Debug\net9.0\GameEngineEcs.csproj.AssemblyReference.cache
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngineEcs\obj\Debug\net9.0\GameEngineEcs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngineEcs\obj\Debug\net9.0\GameEngineEcs.AssemblyInfoInputs.cache
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngineEcs\obj\Debug\net9.0\GameEngineEcs.AssemblyInfo.cs
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngineEcs\obj\Debug\net9.0\GameEngineEcs.csproj.CoreCompileInputs.cache
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngineEcs\obj\Debug\net9.0\GameEngi.85167DE2.Up2Date
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngineEcs\obj\Debug\net9.0\GameEngineEcs.dll
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngineEcs\obj\Debug\net9.0\refint\GameEngineEcs.dll
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngineEcs\obj\Debug\net9.0\GameEngineEcs.pdb
+C:\Users\wenard\Desktop\gitochek\cs\src\GameEngineEcs\obj\Debug\net9.0\ref\GameEngineEcs.dll

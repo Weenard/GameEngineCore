@@ -1,11 +1,79 @@
 {
   "version": 3,
   "targets": {
-    "net9.0": {}
+    "net9.0": {
+      "Leopotam.Ecs/1.0.1": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/Leopotam.Ecs.dll": {}
+        },
+        "runtime": {
+          "lib/netstandard2.0/Leopotam.Ecs.dll": {}
+        }
+      },
+      "Leopotam.EcsLite/1.0.1": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/Leopotam.EcsLite.dll": {}
+        },
+        "runtime": {
+          "lib/netstandard2.0/Leopotam.EcsLite.dll": {}
+        }
+      },
+      "GeomLib/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "Leopotam.EcsLite": "1.0.1"
+        },
+        "compile": {
+          "bin/placeholder/GeomLib.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/GeomLib.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "Leopotam.Ecs/1.0.1": {
+      "sha512": "ypxVtnCr1llfJ032+TS7wmQukIZWtXPFg4LJu0JIAlC00GD6CDL4ueVQfSeSzecWNwbnn1psbqf/dD/wIliPPw==",
+      "type": "package",
+      "path": "leopotam.ecs/1.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "leopotam.ecs.1.0.1.nupkg.sha512",
+        "leopotam.ecs.nuspec",
+        "lib/netstandard2.0/Leopotam.Ecs.dll"
+      ]
+    },
+    "Leopotam.EcsLite/1.0.1": {
+      "sha512": "IdnqgAyLTWUtSWBp37q/VnMJrWve0ZKrl0rikj3RIBHo+y2YD+WgWJ81ulDJBtIS/gBfKA6ps0setnSykYsVQw==",
+      "type": "package",
+      "path": "leopotam.ecslite/1.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "leopotam.ecslite.1.0.1.nupkg.sha512",
+        "leopotam.ecslite.nuspec",
+        "lib/netstandard2.0/Leopotam.EcsLite.dll"
+      ]
+    },
+    "GeomLib/1.0.0": {
+      "type": "project",
+      "path": "../GeomLib/GeomLib.csproj",
+      "msbuildProject": "../GeomLib/GeomLib.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net9.0": []
+    "net9.0": [
+      "GeomLib >= 1.0.0",
+      "Leopotam.Ecs >= 1.0.1",
+      "Leopotam.EcsLite >= 1.0.1"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\wenard\\.nuget\\packages\\": {},
@@ -34,12 +102,17 @@
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "C:\\Program Files\\dotnet\\library-packs": {},
-        "https://api.nuget.org/v3/index.json": {}
+        "https://api.nuget.org/v3/index.json": {},
+        "https://github.com/Leopotam/ecslite.git": {}
       },
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\wenard\\Desktop\\gitochek\\cs\\src\\GeomLib\\GeomLib.csproj": {
+              "projectPath": "C:\\Users\\wenard\\Desktop\\gitochek\\cs\\src\\GeomLib\\GeomLib.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
@@ -57,6 +130,16 @@
     "frameworks": {
       "net9.0": {
         "targetAlias": "net9.0",
+        "dependencies": {
+          "Leopotam.Ecs": {
+            "target": "Package",
+            "version": "[1.0.1, )"
+          },
+          "Leopotam.EcsLite": {
+            "target": "Package",
+            "version": "[1.0.1, )"
+          }
+        },
         "imports": [
           "net461",
           "net462",
