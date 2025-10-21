@@ -187,9 +187,8 @@ public class CollisionSystem : IEcsRunSystem
                 velocity.value = fitting_collision.resulting_speed;
                 collision_list.Clear();
             } while (collided == true);
-            Console.ForegroundColor = ConsoleColor.Green;
-            Console.WriteLine($"Just iterated to position ({position.value.x}, {position.value.y})");
             Console.ForegroundColor = originalColor;
+            Console.WriteLine($"Just iterated to position ({position.value.x}, {position.value.y})");
         }
     }
 }
