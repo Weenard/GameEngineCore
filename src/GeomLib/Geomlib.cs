@@ -93,7 +93,6 @@ public struct Line
         {
             a = line1.begin.DistanceToLine(line2);
             b = line1.end.DistanceToLine(line2);
-            Console.WriteLine($"{a} {b}");
             displace = line1.ToVector() * (a / (a + b));
             return line1.begin + displace;
         }

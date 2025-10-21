@@ -79,7 +79,7 @@ public class MovementSystem : IEcsRunSystem
             position.prev_value = position.value;
             position.value += velocity.value;
 
-            Console.WriteLine($"Just iterated to position ({position.value.x}, {position.value.y})");
+            // Console.WriteLine($"Just iterated to position ({position.value.x}, {position.value.y}) before any bounce");
         }
     }
 }
@@ -88,6 +88,8 @@ public class CollisionSystem : IEcsRunSystem
 {
     public void Run(IEcsSystems systems)
     {
+        ConsoleColor originalColor = Console.ForegroundColor;
+        Console.ForegroundColor = ConsoleColor.DarkGray;
         EcsWorld world = systems.GetWorld();
         bool collided;
         List <Collision> collision_list = new();
@@ -109,7 +111,6 @@ public class CollisionSystem : IEcsRunSystem
 
             do
             {
-                // Recompute current frame path and guards
                 Line fly_path = new Line(position.prev_value, position.value);
                 double path_len = fly_path.Length();
                 if (path_len <= 1e-9)
@@ -150,14 +151,15 @@ public class CollisionSystem : IEcsRunSystem
                         }
                         );
                         collided = true;
-
                     }
                     else if (intersection != null)
                     {
-                        double backtrack = radius.value / sinus;
+                        Console.WriteLine($"Intersection candidate spotted at ({intersection.Value.x}, {intersection.Value.y})");
+                        double backtrack = radius.value / sinus + Point.DistanceToPoint(intersection.Value, position.value);
 
                         Vector backtrack_vector = -fly_path.ToVector() * (backtrack / path_len);
                         Point reflection_position = position.value + backtrack_vector;
+                        Console.WriteLine($"Calculated reflection position candidate: ({reflection_position.x}, {reflection_position.y})");
 
                         collision_list.Add(new Collision
                         {
@@ -171,7 +173,6 @@ public class CollisionSystem : IEcsRunSystem
                 }
                 if (collision_list.Count == 0)
                     break;
-                Console.WriteLine(collision_list.Count);
                 foreach (Collision collision in collision_list)
                 {
                     if (Point.DistanceToPoint(collision.collision_point, position.prev_value) <= shortest_flight_before_coll)
@@ -179,14 +180,16 @@ public class CollisionSystem : IEcsRunSystem
                         shortest_flight_before_coll = Point.DistanceToPoint(collision.collision_point, position.prev_value);
                         fitting_collision = collision;
                     }
-                    Console.WriteLine($"Object collided at position ({collision.collision_point.x}, {collision.collision_point.y})");
-                    Thread.Sleep(100);
                 }
+                Console.WriteLine($"Chose best candidate for reflection position: ({fitting_collision.collision_point.x}, {fitting_collision.collision_point.y})");
                 position.value = fitting_collision.new_position;
-                position.prev_value = fitting_collision.new_position;
+                position.prev_value = fitting_collision.collision_point;
                 velocity.value = fitting_collision.resulting_speed;
                 collision_list.Clear();
             } while (collided == true);
+            Console.ForegroundColor = ConsoleColor.Green;
+            Console.WriteLine($"Just iterated to position ({position.value.x}, {position.value.y})");
+            Console.ForegroundColor = originalColor;
         }
     }
 }
