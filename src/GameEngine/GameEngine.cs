@@ -30,7 +30,7 @@ public class Wall : GameObject
     public override bool HasTransform()
         => true;
 
-    public virtual Line GetTransform()
+public override Line GetTransform()
         => c_line;
 
     public Line GetLine() => c_line;
@@ -53,11 +53,17 @@ public class Sharik : GameObject
     public override bool HasVelocity()
         => true;
 
+    public override bool HasRadius()
+        => true;
+
     public override Vector GetVelocity()
         => c_speed;
 
     public override Point GetPosition()
         => c_coordinates;
+
+    public override double GetRadius()
+        => c_radius;
 
     public override void Iterate()
     {
@@ -78,6 +84,9 @@ public abstract class GameObject
     public virtual bool HasVelocity()
         => false;
 
+    public virtual bool HasRadius()
+        => false;
+
     public virtual Line GetTransform()
         => new Line();
 
@@ -86,4 +95,7 @@ public abstract class GameObject
 
     public virtual Point GetPosition()
         => new Point();
+
+    public virtual double GetRadius()
+        => 0;
 }

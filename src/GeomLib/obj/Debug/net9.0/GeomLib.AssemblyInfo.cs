@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GeomLib")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+248a35ee476058bff8fa6bad37b7aedc66c16ae2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4742431391e5c04276645dabd33d685065ad30c0")]
 [assembly: System.Reflection.AssemblyProductAttribute("GeomLib")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GeomLib")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

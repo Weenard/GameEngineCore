@@ -36,7 +36,8 @@
       "GameEngine/1.0.0": {
         "dependencies": {
           "GeomLib": "1.0.0",
-          "Leopotam.Ecs": "1.0.1"
+          "Leopotam.Ecs": "1.0.1",
+          "Leopotam.EcsLite": "1.0.1"
         },
         "runtime": {
           "GameEngine.dll": {
@@ -46,6 +47,9 @@
         }
       },
       "GeomLib/1.0.0": {
+        "dependencies": {
+          "Leopotam.EcsLite": "1.0.1"
+        },
         "runtime": {
           "GeomLib.dll": {
             "assemblyVersion": "1.0.0.0",

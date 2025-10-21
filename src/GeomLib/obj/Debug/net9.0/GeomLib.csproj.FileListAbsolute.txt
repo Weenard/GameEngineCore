@@ -10,4 +10,3 @@ C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\obj\Debug\net9.0\refint\GeomLib.
 C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\obj\Debug\net9.0\GeomLib.pdb
 C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\obj\Debug\net9.0\ref\GeomLib.dll
 C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\obj\Debug\net9.0\GeomLib.csproj.AssemblyReference.cache
-C:\Users\wenard\Desktop\gitochek\cs\src\GeomLib\obj\Debug\net9.0\GeomLib.sourcelink.json

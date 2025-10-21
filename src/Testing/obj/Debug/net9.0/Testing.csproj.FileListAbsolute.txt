@@ -40,4 +40,3 @@ C:\Users\wenard\Desktop\gitochek\cs\src\Testing\bin\Debug\net9.0\Leopotam.Ecs.dl
 C:\Users\wenard\Desktop\gitochek\cs\src\Testing\bin\Debug\net9.0\Leopotam.EcsLite.dll
 C:\Users\wenard\Desktop\gitochek\cs\src\Testing\bin\Debug\net9.0\GameEngineEcs.dll
 C:\Users\wenard\Desktop\gitochek\cs\src\Testing\bin\Debug\net9.0\GameEngineEcs.pdb
-C:\Users\wenard\Desktop\gitochek\cs\src\Testing\obj\Debug\net9.0\Testing.sourcelink.json
